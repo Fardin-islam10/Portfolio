@@ -1,4 +1,5 @@
 import { Hero } from "@/components/sections/Hero";
+import { WhyHire } from "@/components/sections/WhyHire";
 import { About } from "@/components/sections/About";
 import { Skills } from "@/components/sections/Skills";
 import { Projects } from "@/components/sections/ProjectsSection";
@@ -16,6 +17,7 @@ export default function HomePage() {
         hasPhoto={hasProfilePhoto()}
         hasResume={hasResume()}
       />
+      <WhyHire />
       <About />
       <Skills />
       <Projects />

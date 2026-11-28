@@ -16,7 +16,7 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/smfardinislam/",
   githubHandle: "Fardin-islam10",
   resumePath: "/resume/Fardin-Islam-CV.pdf",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://fardinislam.dev",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://fardin-portfolio-nine.vercel.app",
 } as const;
 
 export const profileTitle = `${profile.name} | Frontend Engineer`;

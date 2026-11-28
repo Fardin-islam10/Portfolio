@@ -53,13 +53,15 @@ export function Hero({
       >
         <motion.p
           variants={item}
-          className="mb-6 inline-flex flex-wrap items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.26em] text-muted"
+          className="mb-6 inline-flex flex-wrap items-center gap-2.5 rounded-full border border-line bg-surface/60 px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-muted"
         >
           <span className="relative flex h-2 w-2">
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-live opacity-60" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-live" />
           </span>
-          {profile.heroLabel}
+          <span className="text-foreground">Open to internships &amp; junior roles</span>
+          <span aria-hidden="true" className="hidden text-subtle sm:inline">/</span>
+          <span className="hidden sm:inline">{profile.heroLabel}</span>
         </motion.p>
 
         <motion.h1
@@ -115,7 +117,7 @@ export function Hero({
               CV coming soon
             </span>
           )}
-          <Button href="#contact" variant="link" size="md">
+          <Button href="#contact" variant="ghost" size="md">
             Let&apos;s Connect
             <ArrowUpRight
               className="h-4 w-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

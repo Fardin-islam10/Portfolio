@@ -7,7 +7,7 @@ const facts: Array<{ label: string; value: string }> = [
   { label: "University", value: "AIUB" },
   { label: "Program", value: "Computer Science & Engineering" },
   { label: "Graduating", value: "2027" },
-  { label: "Focus", value: "Full-Stack + AI" },
+  { label: "Focus", value: "Frontend → Backend" },
   { label: "Based in", value: profile.basedIn },
 ];
 
@@ -20,7 +20,7 @@ export function About() {
         <Reveal>
           <SectionHeading
             eyebrow="About"
-            title="Building for the web. Learning for the future."
+            title="Frontend engineer. Growing into backend."
             description="A short view of where I am today and where I'm heading."
           />
         </Reveal>
@@ -33,16 +33,16 @@ export function About() {
                 <span className="italic text-accent">
                   Computer Science &amp; Engineering student
                 </span>{" "}
-                at AIUB and a full-stack web developer. I build modern web
-                applications with clean engineering, and I&apos;m growing a serious
-                foundation in AI and machine learning.
+                at AIUB and a frontend engineer. I build fast, accessible
+                interfaces with React and Next.js, and I&apos;m now learning the
+                backend side: Node.js, APIs and databases.
               </p>
               <p className="leading-relaxed text-muted">
-                My direction is practical: ship good software today, study
-                intelligent systems tomorrow, and keep learning toward
-                becoming an engineer who can do both — building products that
-                are fast, accessible and well-architected, and training
-                toward AI/software engineering as a career.
+                My focus today is frontend craft: typed components, responsive
+                layouts, performance and accessibility that hold up in real
+                use. Next, I&apos;m working through a backend roadmap so I can
+                build the APIs and data layers behind my interfaces too, and
+                own a feature from the database to the browser.
               </p>
             </div>
           </Reveal>
@@ -84,16 +84,16 @@ export function About() {
               <div className="mt-7 border-t border-line pt-6">
                 <ul className="flex flex-wrap gap-2">
                   <li>
-                    <Chip tone="neutral">Full-Stack Web Development</Chip>
+                    <Chip tone="neutral">Frontend Engineering</Chip>
                   </li>
                   <li>
-                    <Chip tone="accent">Artificial Intelligence</Chip>
+                    <Chip tone="neutral">React &amp; Next.js</Chip>
                   </li>
                   <li>
-                    <Chip tone="accent">Machine Learning</Chip>
+                    <Chip tone="neutral">Accessibility</Chip>
                   </li>
                   <li>
-                    <Chip tone="neutral">Software Engineering</Chip>
+                    <Chip tone="accent">Backend (learning)</Chip>
                   </li>
                 </ul>
               </div>

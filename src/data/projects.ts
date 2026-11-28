@@ -16,6 +16,7 @@ export type Project = {
   description: string;
   technologies: string[];
   image?: string;
+  screenshots?: { src: string; alt: string }[];
   githubUrl?: string;
   liveUrl?: string;
   caseStudy?: CaseStudy;
@@ -49,4 +50,26 @@ export type Project = {
  *   },
  * },
  */
-export const projects: Project[] = [];
+export const projects: Project[] = [
+  {
+    slug: "mealmate",
+    title: "MealMate — Mess Management System",
+    description:
+      "Browser-based app for shared living (messes, hostels, shared flats) that tracks members, meals, contributions and expenses, and works out each member's monthly cost from the meal rate.",
+    technologies: ["HTML5", "CSS", "JavaScript", "LocalStorage", "GitHub Pages"],
+    image: "/images/projects/mealmate-dashboard.webp",
+    screenshots: [
+      {
+        src: "/images/projects/mealmate-dashboard.webp",
+        alt: "MealMate dashboard with stat cards and balance overview",
+      },
+      {
+        src: "/images/projects/mealmate-calendar.webp",
+        alt: "MealMate meal calendar view",
+      },
+    ],
+    githubUrl: "https://github.com/Fardin-islam10/MealMate",
+    liveUrl: "https://fardin-islam10.github.io/MealMate/",
+    featured: true,
+  },
+];

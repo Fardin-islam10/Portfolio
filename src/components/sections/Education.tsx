@@ -27,7 +27,7 @@ export function Education() {
           <SectionHeading
             eyebrow="Education"
             title="Academic foundation"
-            description="Formal engineering study backing the work I build in public."
+            description="From school science to a CSE degree — the formal study behind the work I build in public."
           />
         </Reveal>
 
@@ -38,8 +38,11 @@ export function Education() {
               className="absolute right-0 top-0 h-44 w-44 translate-x-1/3 -translate-y-1/3 rounded-full bg-[var(--accent-tint)]"
             />
             <div className="relative">
-              {educationItems.map((item) => (
-                <div key={item.institution}>
+              {educationItems.map((item, i) => (
+                <div
+                  key={item.institution}
+                  className={i > 0 ? "mt-10 border-t border-line pt-10" : undefined}
+                >
                   <div className="flex flex-col-reverse gap-6 md:flex-row md:items-center md:justify-between">
                     <div className="flex items-center gap-4">
                       <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-elevated text-rust">
@@ -58,15 +61,19 @@ export function Education() {
                     </span>
                   </div>
 
-                  <dl className="mt-8 flex flex-col gap-4">
-                    <ReceiptRow label="University" value="American International University-Bangladesh" />
-                    <ReceiptRow label="Program" value="Computer Science & Engineering" />
-                    <ReceiptRow label="Graduation" value="Expected 2027" />
-                  </dl>
+                  {item.rows && item.rows.length > 0 && (
+                    <dl className="mt-8 flex flex-col gap-4">
+                      {item.rows.map((row) => (
+                        <ReceiptRow key={row.label} label={row.label} value={row.value} />
+                      ))}
+                    </dl>
+                  )}
 
-                  <p className="mt-7 text-[14.5px] leading-relaxed text-muted">
-                    {item.detail}
-                  </p>
+                  {item.detail && (
+                    <p className="mt-7 text-[14.5px] leading-relaxed text-muted">
+                      {item.detail}
+                    </p>
+                  )}
 
                   {item.extras && item.extras.length > 0 && (
                     <ul className="mt-5 flex flex-wrap gap-2">

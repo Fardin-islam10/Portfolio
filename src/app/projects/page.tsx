@@ -6,7 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Selected projects by S M Fardin Islam — full-stack builds and AI experiments documented with source, live demos and case studies.",
+    "Selected projects by S M Fardin Islam — frontend builds documented with source, live demos and case studies.",
 };
 
 export default function ProjectsPage() {
@@ -25,7 +25,7 @@ export default function ProjectsPage() {
         </Reveal>
         <Reveal delay={0.12}>
           <p className="mt-5 max-w-xl leading-relaxed text-muted">
-            Full-stack builds and AI experiments — documented with source,
+            Frontend builds and early backend work — documented with source,
             live links and the thinking behind them. This page grows as the
             work does.
           </p>

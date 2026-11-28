@@ -58,7 +58,7 @@ export default function OgImage() {
             </div>
           </div>
           <div style={{ fontSize: "15px", letterSpacing: "2px", color: rust, fontFamily: mono }}>
-            FULL-STACK · AI / ML
+            FRONTEND · REACT · NEXT.JS
           </div>
         </div>
 
@@ -100,8 +100,8 @@ export default function OgImage() {
               lineHeight: 1.5,
             }}
           >
-            <div>Full-Stack Developer.</div>
-            <div>AI Enthusiast.</div>
+            <div>Frontend Engineer.</div>
+            <div>Growing into Backend.</div>
             <div>Future Engineer.</div>
           </div>
         </div>

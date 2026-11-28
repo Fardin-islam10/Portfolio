@@ -1,49 +1,51 @@
+export type LearningStatus = "in-progress" | "next";
+
 export type LearningCategory = {
   label: string;
   index: string;
+  status: LearningStatus;
   topics: string[];
 };
 
 /**
- * Topics in active study — a snapshot of current learning.
- * These are subjects, not completed credentials.
+ * Backend roadmap — the path from frontend into backend engineering.
+ * These are study topics, not completed credentials.
  */
 export const learningCategories: LearningCategory[] = [
   {
-    label: "Full-Stack Development",
+    label: "Node.js + Express",
     index: "01",
-    topics: [
-      "Advanced React patterns",
-      "Server-side rendering & APIs",
-      "Backend design & databases",
-      "Web performance optimization",
-    ],
+    status: "in-progress",
+    topics: ["Routing", "Middleware", "Error handling"],
   },
   {
-    label: "Artificial Intelligence",
+    label: "REST API design",
     index: "02",
-    topics: [
-      "AI fundamentals",
-      "Neural networks",
-      "Natural language processing",
-    ],
+    status: "in-progress",
+    topics: ["Resource modelling", "Validation with zod", "Status codes & pagination"],
   },
   {
-    label: "Machine Learning",
+    label: "PostgreSQL & data modelling",
     index: "03",
-    topics: [
-      "Classical ML algorithms",
-      "Data preparation & modeling",
-      "Model evaluation & interpretation",
-    ],
+    status: "next",
+    topics: ["Schema design", "SQL joins & indexes", "ORM (Prisma)"],
   },
   {
-    label: "Software Engineering",
+    label: "Authentication",
     index: "04",
-    topics: [
-      "System design principles",
-      "Testing & CI/CD",
-      "Clean, maintainable architecture",
-    ],
+    status: "next",
+    topics: ["Sessions vs JWT", "Password hashing", "OAuth basics"],
+  },
+  {
+    label: "Testing & CI",
+    index: "05",
+    status: "next",
+    topics: ["Unit & integration tests", "GitHub Actions"],
+  },
+  {
+    label: "Deployment",
+    index: "06",
+    status: "next",
+    topics: ["Docker basics", "Env config", "Hosting & monitoring"],
   },
 ];

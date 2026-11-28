@@ -5,7 +5,7 @@ import { cache } from "react";
 
 export const hasProfilePhoto = cache(() => {
   try {
-    return existsSync(join(process.cwd(), "public", "images", "profile.jpg"));
+    return existsSync(join(process.cwd(), "public", "images", "profile-card.jpg"));
   } catch {
     return false;
   }

@@ -60,12 +60,14 @@ export const metadata: Metadata = {
   description: profileDescription,
   keywords: [
     "S M Fardin Islam",
-    "Full-Stack Developer",
+    "Frontend Engineer",
+    "Frontend Developer",
     "Web Developer",
-    "Artificial Intelligence",
-    "Machine Learning",
     "React",
-    "Python",
+    "Next.js",
+    "TypeScript",
+    "Accessibility",
+    "Node.js",
     "Computer Science",
     "AIUB",
     "Portfolio",
@@ -125,6 +127,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${fraunces.variable} ${dmSans.variable} ${dmMono.variable} h-full antialiased`}
     >
       <head>

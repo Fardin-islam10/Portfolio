@@ -1,8 +1,14 @@
+export type EducationRow = {
+  label: string;
+  value: string;
+};
+
 export type EducationItem = {
   institution: string;
   degree: string;
   period: string;
-  detail: string;
+  rows?: EducationRow[];
+  detail?: string;
   extras?: string[];
 };
 
@@ -10,18 +16,42 @@ export const educationItems: EducationItem[] = [
   {
     institution: "American International University-Bangladesh (AIUB)",
     degree: "BSc in Computer Science & Engineering",
-    period: "Expected Graduation — 2027",
+    period: "2024 — Expected 2027",
+    rows: [
+      { label: "Program", value: "Computer Science & Engineering" },
+      { label: "CGPA", value: "3.76 / 4.00 (after 8th semester)" },
+      { label: "Activities", value: "Volunteer, AIUB Computer Club" },
+    ],
     detail:
-      "Pursuing a Computer Science & Engineering degree with a focus on full-stack development and a growing specialization in artificial intelligence and machine learning.",
+      "Key coursework behind the frontend work I ship and the backend skills I'm building — data structures, databases and software engineering practice.",
     extras: [
-      "Full-stack web development",
-      "Data structures & algorithms",
-      "Foundations of AI & ML",
-      "Software engineering practice",
+      "Data Structures & Algorithms",
+      "Object-Oriented Programming",
+      "C#",
+      "Database Management",
+      "Software Engineering",
+      "Artificial Intelligence",
+      "Web Technologies",
     ],
   },
-];
-
-export const educationExtrasPlaceholder = [
-  "Relevant coursework, achievements and activities are added here as they happen.",
+  {
+    institution: "Govt. Ananda Mohan College, Mymensingh",
+    degree: "Higher Secondary Certificate (HSC) — Science",
+    period: "2022",
+    rows: [
+      { label: "Board", value: "Mymensingh" },
+      { label: "Group", value: "Science" },
+      { label: "GPA", value: "5.00 / 5.00" },
+    ],
+  },
+  {
+    institution: "Abdul Hakim Smriti Model High School",
+    degree: "Secondary School Certificate (SSC) — Science",
+    period: "2020",
+    rows: [
+      { label: "Board", value: "Mymensingh" },
+      { label: "Group", value: "Science" },
+      { label: "GPA", value: "5.00 / 5.00" },
+    ],
+  },
 ];

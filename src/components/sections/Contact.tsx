@@ -17,7 +17,7 @@ export function Contact() {
           <SectionHeading
             eyebrow="Contact"
             title="Let's build something meaningful."
-            description="I'm open to internship and junior-level opportunities, software development, collaborations, freelance work and research. Tell me about your project — I usually reply within a day."
+            description="I'm open to frontend internships, junior frontend roles, collaborations and freelance work. Tell me about your project — I usually reply within a day."
             align="center"
           />
         </Reveal>

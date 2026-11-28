@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>S M Fardin Islam — CV</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm 14mm 16mm; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body {
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    font-size: 10pt;
+    line-height: 1.42;
+    color: #1f2933;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a { color: inherit; text-decoration: none; }
+  .accent { color: #1e3a5f; }
+
+  header { padding-bottom: 9pt; border-bottom: 1.6pt solid #1e3a5f; }
+  h1 {
+    font-size: 23pt; font-weight: 700; letter-spacing: 0.2pt;
+    color: #10243f; line-height: 1.1;
+  }
+  .title { margin-top: 3pt; font-size: 11pt; font-weight: 600; color: #1e3a5f; }
+  .contact { margin-top: 6pt; font-size: 9pt; color: #3e4c59; }
+  .contact span + span::before { content: "•"; margin: 0 6pt; color: #9aa5b1; }
+
+  section { margin-top: 11pt; }
+  h2 {
+    font-size: 9.5pt; font-weight: 700; letter-spacing: 1.4pt;
+    text-transform: uppercase; color: #1e3a5f;
+    padding-bottom: 3pt; margin-bottom: 6pt;
+    border-bottom: 0.6pt solid #cbd2d9;
+  }
+
+  .summary { color: #323f4b; }
+
+  .skills { display: grid; grid-template-columns: 118pt 1fr; row-gap: 3pt; }
+  .skills dt { font-weight: 600; color: #10243f; }
+  .skills dd { color: #323f4b; }
+
+  .entry + .entry { margin-top: 9pt; }
+  .entry-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+  .entry-title { font-weight: 700; font-size: 10.5pt; color: #10243f; }
+  .entry-meta { font-size: 9pt; color: #52606d; white-space: nowrap; }
+  .entry-sub { font-size: 9.3pt; color: #52606d; margin-top: 1pt; }
+  .entry-sub a, .links a { color: #1e3a5f; }
+  .links { font-size: 9pt; white-space: nowrap; }
+  .links a + a::before { content: "|"; margin: 0 5pt; color: #9aa5b1; }
+
+  ul { margin-top: 3pt; padding-left: 13pt; }
+  li { margin-top: 1.5pt; color: #323f4b; }
+  li::marker { color: #1e3a5f; }
+
+  .tech { margin-top: 3pt; font-size: 9pt; color: #52606d; }
+  .tech b { font-weight: 600; color: #3e4c59; }
+
+  .courses { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 16pt; }
+  .course-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8pt; }
+  .course-title { font-weight: 700; font-size: 9.8pt; color: #10243f; }
+  .course p { font-size: 9pt; line-height: 1.35; color: #323f4b; margin-top: 1pt; }
+  .course .project { margin-top: 1.5pt; font-size: 8.8pt; color: #52606d; }
+  .course .project a { color: #1e3a5f; }
+
+  .refs { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 16pt; break-inside: avoid; page-break-inside: avoid; }
+  .ref { break-inside: avoid; page-break-inside: avoid; }
+  .ref-name { font-weight: 700; font-size: 10pt; color: #10243f; }
+  .ref p { font-size: 9pt; line-height: 1.4; color: #323f4b; }
+  .ref a { color: #1e3a5f; }
+
+  /* Justified body text (headings, titles and the contact line stay left-aligned) */
+  .summary, .skills dd, li, .course p, .entry-sub {
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+  }
+
+  /* Two-page layout: never split an entry, course or heading from its content */
+  h2 { break-after: avoid; page-break-after: avoid; }
+  .entry, .course, .skills, .summary { break-inside: avoid; page-break-inside: avoid; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>S M Fardin Islam</h1>
+  <p class="title">Frontend Engineer &nbsp;|&nbsp; React · Next.js · TypeScript</p>
+  <p class="contact">
+    <span><a href="mailto:s.m.fardin75@gmail.com">s.m.fardin75@gmail.com</a></span>
+    <span><a href="https://fardinislam.dev">fardinislam.dev</a></span>
+    <span><a href="https://github.com/Fardin-islam10">github.com/Fardin-islam10</a></span>
+    <span><a href="https://linkedin.com/in/smfardinislam">linkedin.com/in/smfardinislam</a></span>
+    <span>Bangladesh</span>
+  </p>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p class="summary">
+    Computer Science &amp; Engineering student at AIUB (CGPA 3.76/4.00, expected 2027) focused on
+    frontend engineering. Builds responsive, accessible interfaces with React, Next.js and
+    TypeScript, with attention to typed, maintainable components and fast page loads. Currently
+    extending into backend development with Node.js, REST APIs and PostgreSQL. Seeking a
+    frontend or full-stack internship or junior role.
+  </p>
+</section>
+
+<section>
+  <h2>Technical Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>TypeScript, JavaScript, HTML, CSS, Python, C++, C#</dd>
+    <dt>Frontend</dt><dd>React, Next.js (App Router), Tailwind CSS, Framer Motion, Three.js / React Three Fiber</dd>
+    <dt>Backend (learning)</dt><dd>Node.js, REST API design, SQL / PostgreSQL</dd>
+    <dt>Practices</dt><dd>Component architecture, responsive layout, web performance, accessibility (semantic HTML, keyboard support), SEO</dd>
+    <dt>Tools</dt><dd>Git, GitHub, GitHub Pages, Vercel, VS Code</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Projects</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Personal Portfolio</span>
+      <span class="links"><a href="https://fardinislam.dev">Live</a><a href="https://github.com/Fardin-islam10">GitHub</a></span>
+    </div>
+    <p class="entry-sub">Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4</p>
+    <ul>
+      <li>Designed and built a responsive portfolio site with a custom design system, light/dark theming and accessible navigation.</li>
+      <li>Implemented data-driven project cards and per-project case-study routes, so new work is added by editing a single data file.</li>
+      <li>Built an interactive 3D hero with React Three Fiber, falling back to a static layout for users who prefer reduced motion.</li>
+      <li>Developed a contact form backed by a server API route with Zod validation and email delivery through Resend.</li>
+      <li>Added generated Open Graph images, sitemap and robots configuration for search and link previews.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">MealMate — Mess Management System</span>
+      <span class="links"><a href="https://fardin-islam10.github.io/MealMate/">Live</a><a href="https://github.com/Fardin-islam10/MealMate">Source</a></span>
+    </div>
+    <p class="entry-sub">HTML5, CSS, JavaScript (vanilla), LocalStorage, GitHub Pages</p>
+    <ul>
+      <li>Built a browser-based app for shared living (messes, hostels, shared flats) that tracks members, meals, contributions and expenses.</li>
+      <li>Implemented a monthly summary that calculates the meal rate (total expenses ÷ total meals) and each member's cost and balance.</li>
+      <li>Developed a dashboard, member management, expense tracking with “Paid By” attribution, and a meal calendar (Full / Half / Zero).</li>
+      <li>Persisted all data client-side with LocalStorage (no backend) and designed a custom dark UI with glassmorphism and animations.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">BSc in Computer Science &amp; Engineering</span>
+      <span class="entry-meta">2024 – Expected 2027</span>
+    </div>
+    <p class="entry-sub">American International University-Bangladesh (AIUB) &nbsp;·&nbsp; CGPA 3.76 / 4.00 (after 8th semester)</p>
+    <ul>
+      <li><b>Activities:</b> Volunteer, AIUB Computer Club</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Higher Secondary Certificate (HSC), Science</span>
+      <span class="entry-meta">2022</span>
+    </div>
+    <p class="entry-sub">Govt. Ananda Mohan College, Mymensingh &nbsp;·&nbsp; Mymensingh Board &nbsp;·&nbsp; GPA 5.00 / 5.00</p>
+  </div>
+
+  <div class="entry">
+    <div class="entry-head">
+      <span class="entry-title">Secondary School Certificate (SSC), Science</span>
+      <span class="entry-meta">2020</span>
+    </div>
+    <p class="entry-sub">Abdul Hakim Smriti Model High School &nbsp;·&nbsp; Mymensingh Board &nbsp;·&nbsp; GPA 5.00 / 5.00</p>
+  </div>
+</section>
+
+<!--
+  Relevant Coursework — to add a course project, put this line inside that course's <div class="course">,
+  right after its <p>:
+    <p class="project"><b>Project:</b> Project Name &nbsp;·&nbsp; <a href="https://...">Live</a> | <a href="https://github.com/...">Source</a></p>
+  To show a link at the right of the course title instead, add inside .course-head:
+    <span class="links"><a href="https://...">Live</a></span>
+-->
+<section>
+  <h2>Relevant Coursework</h2>
+  <div class="courses">
+    <div class="course">
+      <div class="course-head"><span class="course-title">Data Structures &amp; Algorithms</span></div>
+      <p>Arrays, linked lists, stacks, queues, trees and graphs; sorting, searching and
+        complexity analysis for choosing efficient solutions.</p>
+    </div>
+    <div class="course">
+      <div class="course-head"><span class="course-title">Object-Oriented Programming</span></div>
+      <p>Classes, encapsulation, inheritance, polymorphism and interfaces, applied to
+        designing modular, reusable code.</p>
+    </div>
+    <div class="course">
+      <div class="course-head"><span class="course-title">Software Engineering</span></div>
+      <p>Software development life cycle, requirements analysis, UML design, testing and
+        team-based project planning.</p>
+      <p class="project"><b>Project:</b> AI-Powered Resume/Job Matcher (team of 5). Planned with the Incremental model:
+        SRS with user stories and a requirements traceability matrix, system design, Figma wireframes and a Git
+        workflow for ATS resume scoring, skill-gap analysis, placement reports and recruiter screening.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>References</h2>
+  <div class="refs">
+    <div class="ref">
+      <p class="ref-name">Fahad Khandoker</p>
+      <p>Lecturer, Department of Computer Science</p>
+      <p>American International University-Bangladesh (AIUB)</p>
+      <p>Relationship: Course teacher</p>
+      <p>Email: <a href="mailto:fahad.khandoker@aiub.edu">fahad.khandoker@aiub.edu</a></p>
+    </div>
+    <div class="ref">
+      <p class="ref-name">Sarwar Jahan Shohan</p>
+      <p>Software Engineer</p>
+      <p>Brac-Aarong</p>
+      <p>Email: <a href="mailto:shohan.seu61@gmail.com">shohan.seu61@gmail.com</a></p>
+      <p>Phone: +880 1777-382007</p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/shohan177">linkedin.com/in/shohan177</a></p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

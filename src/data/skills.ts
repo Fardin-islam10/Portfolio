@@ -1,4 +1,4 @@
-export type SkillCategory = "languages" | "framework" | "tools";
+export type SkillCategory = "frontend" | "backend" | "tools";
 
 export type Skill = {
   name: string;
@@ -15,46 +15,61 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    category: "languages",
-    label: "Languages",
+    category: "frontend",
+    label: "Frontend",
     index: "01",
     skills: [
       {
-        name: "Python",
-        glyph: "python",
-        note: "Used for scripting, automation and exploratory data work — the language I'm building my AI/ML foundation on.",
-      },
-      {
-        name: "C++",
-        glyph: "cpp",
-        note: "Strong fundamentals in C++ — algorithms, data structures and system-level thinking.",
+        name: "TypeScript",
+        glyph: "typescript",
+        note: "Typed components and data models that catch bugs before the browser does.",
       },
       {
         name: "JavaScript",
         glyph: "javascript",
-        note: "Core language of the modern web. Powers the interactivity in everything I build.",
+        note: "Core language of the web. Powers the interactivity in everything I build.",
       },
       {
-        name: "HTML",
+        name: "React",
+        glyph: "react",
+        note: "Component-driven UI: composable, state-aware and easy to maintain.",
+      },
+      {
+        name: "Next.js",
+        glyph: "next",
+        note: "App Router, server components and fast, SEO-friendly pages. This site runs on it.",
+      },
+      {
+        name: "Tailwind CSS",
+        glyph: "tailwind",
+        note: "Utility-first styling with design tokens for consistent, responsive layouts.",
+      },
+      {
+        name: "HTML & CSS",
         glyph: "html",
-        note: "Semantics-first markup — accessible, structured and meaningful by default.",
-      },
-      {
-        name: "CSS",
-        glyph: "css",
-        note: "Modern styling — layout systems, responsive design and precise visual control.",
+        note: "Semantic, accessible markup and modern layout: grid, flexbox and fluid type.",
       },
     ],
   },
   {
-    category: "framework",
-    label: "Framework / Development",
+    category: "backend",
+    label: "Backend · learning",
     index: "02",
     skills: [
       {
-        name: "React",
-        glyph: "react",
-        note: "Component-driven UI development for fast, maintainable web applications.",
+        name: "Node.js",
+        glyph: "node",
+        note: "Server-side JavaScript. Building small services and route handlers with it.",
+      },
+      {
+        name: "REST APIs",
+        glyph: "api",
+        note: "Designing clear endpoints, status codes and validation, from both sides of the wire.",
+      },
+      {
+        name: "SQL / PostgreSQL",
+        glyph: "postgres",
+        note: "Relational modelling, joins and queries. Learning to design schemas that scale.",
       },
     ],
   },
@@ -77,13 +92,15 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
+export const alsoComfortable = ["Python", "C++"];
+
 export const skillMarquee = [
-  "FULL-STACK",
-  "AI / ML",
-  "PYTHON",
   "REACT",
-  "C++",
-  "JAVASCRIPT",
-  "BUILD → LEARN → CREATE",
-  "WEB ENGINEERING",
+  "NEXT.JS",
+  "TYPESCRIPT",
+  "ACCESSIBILITY",
+  "PERFORMANCE",
+  "DESIGN SYSTEMS",
+  "NODE.JS",
+  "FRONTEND → BACKEND",
 ];

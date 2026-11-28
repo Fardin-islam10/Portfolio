@@ -10,8 +10,8 @@ export function Learning() {
         <Reveal>
           <SectionHeading
             eyebrow="Learning"
-            title="Currently Learning"
-            description="An evolving engineering roadmap — subjects in active study. Real direction, no invented courses, certificates or completion percentages."
+            title="Backend Roadmap"
+            description="How I'm growing from frontend into backend — the steps I'm working through now and the ones coming next. Real direction, no invented courses or completion percentages."
           />
         </Reveal>
 
@@ -22,7 +22,7 @@ export function Learning() {
               <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-sun-ink" />
             </span>
             <p className="font-display text-[18px] font-medium tracking-[-0.01em]">
-              Right now: Full-Stack Development, AI &amp; Machine Learning.
+              Right now: Node.js, Express &amp; REST API design.
             </p>
           </div>
         </Reveal>
@@ -38,9 +38,15 @@ export function Learning() {
                 <div className="flex gap-6 pb-10 last:pb-0 md:gap-10">
                   <span
                     aria-hidden="true"
-                    className="relative z-10 mt-1 grid h-10 w-10 shrink-0 place-items-center rounded-full border border-live/60 bg-surface shadow-[0_0_0_4px_var(--color-background)]"
+                    className={`relative z-10 mt-1 grid h-10 w-10 shrink-0 place-items-center rounded-full border bg-surface shadow-[0_0_0_4px_var(--color-background)] ${
+                      category.status === "in-progress" ? "border-live/60" : "border-line"
+                    }`}
                   >
-                    <span className="h-2.5 w-2.5 rounded-full bg-live" />
+                    <span
+                      className={`h-2.5 w-2.5 rounded-full ${
+                        category.status === "in-progress" ? "bg-live" : "bg-subtle"
+                      }`}
+                    />
                   </span>
 
                   <article className="flex-1 rounded-2xl border border-line bg-surface p-6 shadow-card transition-all duration-300 hover:border-accent/60 md:p-7">
@@ -48,9 +54,16 @@ export function Learning() {
                       <h3 className="font-display text-[20px] font-medium italic tracking-[-0.01em] text-foreground">
                         {category.label}
                       </h3>
-                      <span className="font-mono text-[11px] tracking-[0.2em] text-rust">
-                        {category.index}
-                      </span>
+                      <div className="flex items-center gap-3">
+                        {category.status === "in-progress" ? (
+                          <Chip tone="accent">In progress</Chip>
+                        ) : (
+                          <Chip>Next</Chip>
+                        )}
+                        <span className="font-mono text-[11px] tracking-[0.2em] text-rust">
+                          {category.index}
+                        </span>
+                      </div>
                     </div>
 
                     <ul className="mt-4 flex flex-wrap gap-2">

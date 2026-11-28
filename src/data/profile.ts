@@ -2,11 +2,11 @@ export const profile = {
   name: "S M Fardin Islam",
   shortName: "Fardin",
   monogram: "SF",
-  title: "Full-Stack Web Developer",
-  tagline: "Full-Stack Developer. AI Enthusiast. Future Engineer.",
+  title: "Frontend Engineer",
+  tagline: "Frontend Engineer. Crafting fast, accessible interfaces. Growing into backend.",
   heroLabel: "CSE / AIUB / 2027",
   summary:
-    "I build modern web experiences with clean engineering, and I'm exploring artificial intelligence and machine learning with the goal of becoming an AI/software engineer. Right now that means shipping good full-stack software today while building a serious foundation in intelligent systems for tomorrow.",
+    "I build fast, accessible interfaces with React, Next.js and TypeScript — components that are clean to read, pleasant to use and built to last. Now I'm growing into the backend: APIs, databases and the systems behind the UI, so I can own features end to end.",
   university: "American International University-Bangladesh (AIUB)",
   department: "Computer Science & Engineering",
   graduation: "2027",
@@ -19,6 +19,6 @@ export const profile = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://fardinislam.dev",
 } as const;
 
-export const profileTitle = `${profile.name} | Full-Stack Developer & AI Enthusiast`;
+export const profileTitle = `${profile.name} | Frontend Engineer`;
 export const profileDescription =
-  "Portfolio of S M Fardin Islam, a Computer Science & Engineering student at AIUB focused on full-stack development and artificial intelligence.";
+  "Portfolio of S M Fardin Islam, a frontend engineer and Computer Science & Engineering student at AIUB building with React, Next.js and TypeScript, and growing into backend development.";

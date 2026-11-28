@@ -73,8 +73,8 @@ export function PaperCardFan({
           </div>
 
           <dl className="mt-6 flex flex-col gap-3.5">
-            <ReceiptRow label="Role" value="Full-Stack Developer" />
-            <ReceiptRow label="Focus" value="Full-Stack + AI" />
+            <ReceiptRow label="Role" value="Frontend Engineer" />
+            <ReceiptRow label="Focus" value="Frontend → Backend" />
             <ReceiptRow label="Studying" value="CSE, AIUB" />
             <ReceiptRow label="Graduating" value="2027" />
             <ReceiptRow label="Based in" value="Bangladesh" />
@@ -99,13 +99,13 @@ export function PaperCardFan({
             <div className="mx-auto mt-4 aspect-square w-[86%] overflow-hidden rounded-xl border border-foreground/15">
               {hasPhoto ? (
                 <Image
-                  src="/images/profile.jpg"
+                  src="/images/profile-card.jpg"
                   alt={`Portrait of ${profile.name}`}
                   width={240}
                   height={240}
                   priority
                   sizes="(min-width: 1024px) 240px, 55vw"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-center"
                 />
               ) : (
                 <div className="grid h-full w-full place-items-center bg-background/25">
@@ -117,7 +117,7 @@ export function PaperCardFan({
             </div>
 
             <p className="mt-4 text-center font-display text-[13px] italic leading-snug text-background">
-              Building for the web today, exploring AI for tomorrow.
+              Crafting interfaces today, building the backend behind them next.
             </p>
           </div>
         </div>

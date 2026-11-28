@@ -11,7 +11,7 @@ export function Projects() {
           <SectionHeading
             eyebrow="Selected work"
             title="Selected Work"
-            description="Full-stack builds and AI experiments — documented with source and live links as they ship."
+            description="Frontend builds and early backend work — documented with source and live links as they ship."
           />
         </Reveal>
 

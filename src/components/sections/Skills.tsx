@@ -1,4 +1,4 @@
-import { skillGroups } from "@/data/skills";
+import { alsoComfortable, skillGroups } from "@/data/skills";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal, RevealGroup, RevealItem } from "@/components/ui/Reveal";
 import { TechIcon } from "@/components/ui/TechIcon";
@@ -11,7 +11,7 @@ export function Skills() {
           <SectionHeading
             eyebrow="Skills"
             title="Tools I Build With"
-            description="The core stack I work in daily — grouped by how I use them. No inflated percentages, just the tools behind the work."
+            description="Frontend is where I work every day; backend is where I'm growing next. No inflated percentages, just the tools behind the work."
           />
         </Reveal>
 
@@ -51,6 +51,12 @@ export function Skills() {
             </RevealItem>
           ))}
         </RevealGroup>
+
+        <Reveal>
+          <p className="mt-8 font-mono text-[12px] uppercase tracking-[0.18em] text-muted">
+            Also comfortable with: {alsoComfortable.join(" · ")}
+          </p>
+        </Reveal>
       </div>
     </section>
   );
